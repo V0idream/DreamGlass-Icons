@@ -308,5 +308,42 @@
     "packages": ["com.oneplus.member"],
     "dynamic": "",
     "render": "engraved"
+  },
+  {
+    "id": "rubii",
+    "label": "Rubii",
+    "packages": [
+      "ai.rubii.www"
+    ],
+    "dynamic": "",
+    "render": "engraved",
+    "source": "src-raster/rubii.png"
+  },
+  {
+    "id": "glass-keys",
+    "label": "Glass Keys",
+    "packages": [
+      "com.glasskeys.ime"
+    ],
+    "dynamic": "",
+    "render": "engraved"
+  },
+  {
+    "id": "liquid-island",
+    "label": "LiquidIsland",
+    "packages": [
+      "com.example.liquidisland"
+    ],
+    "dynamic": "",
+    "render": "engraved"
+  },
+  {
+    "id": "super-island-pro",
+    "label": "超级岛Pro",
+    "packages": [
+      "com.superislandpro.cook"
+    ],
+    "dynamic": "",
+    "render": "engraved"
   }
 ]

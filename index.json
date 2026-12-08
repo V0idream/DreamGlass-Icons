@@ -344,6 +344,38 @@
       "sha256": "f4c0073878ca68a6422f7ea590f31975feed03600e09e3928422a24a2567471d",
       "dynamic": "",
       "render": "engraved"
+    },
+    {
+      "package": "ai.rubii.www",
+      "label": "Rubii",
+      "path": "icons/rubii.png",
+      "sha256": "3f53a7e08297c329ddc9e53b3c7171467abcfef89b128db1a736b908617bee0d",
+      "dynamic": "",
+      "render": "engraved"
+    },
+    {
+      "package": "com.glasskeys.ime",
+      "label": "Glass Keys",
+      "path": "icons/glass-keys.png",
+      "sha256": "03301cc802a30382bf8417da5d24b2b4e118911054316469aca72d49240a7e85",
+      "dynamic": "",
+      "render": "engraved"
+    },
+    {
+      "package": "com.example.liquidisland",
+      "label": "LiquidIsland",
+      "path": "icons/liquid-island.png",
+      "sha256": "ad7c11cc38f827ffb3e2fcb477418bb8a2404804af4a61c1ef7e45e0c134f9e8",
+      "dynamic": "",
+      "render": "engraved"
+    },
+    {
+      "package": "com.superislandpro.cook",
+      "label": "超级岛Pro",
+      "path": "icons/super-island-pro.png",
+      "sha256": "ad11f06db588c0a8d78c3d1de4d40d387003bc69b2a9b3a6c8c22c6d6a80e3c2",
+      "dynamic": "",
+      "render": "engraved"
     }
   ]
 }
