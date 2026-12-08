@@ -345,5 +345,15 @@
     ],
     "dynamic": "",
     "render": "engraved"
+  },
+  {
+    "id": "honor-of-kings",
+    "label": "王者荣耀",
+    "packages": [
+      "com.tencent.tmgp.sgame"
+    ],
+    "dynamic": "",
+    "source": "src-raster/honor-of-kings.png",
+    "render": "engraved"
   }
 ]

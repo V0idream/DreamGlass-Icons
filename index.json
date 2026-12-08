@@ -376,6 +376,14 @@
       "sha256": "ad11f06db588c0a8d78c3d1de4d40d387003bc69b2a9b3a6c8c22c6d6a80e3c2",
       "dynamic": "",
       "render": "engraved"
+    },
+    {
+      "package": "com.tencent.tmgp.sgame",
+      "label": "王者荣耀",
+      "path": "icons/honor-of-kings.png",
+      "sha256": "72c0e7f9f0e332ab37fdf117dedc560457c1fb4930509f7369a191d4bdfef6e4",
+      "dynamic": "",
+      "render": "engraved"
     }
   ]
 }
